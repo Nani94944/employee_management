@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="frontend\employee-management-system\src\app\components\attendance\attendance-list\" />
+    <Folder Include="frontend\employee-management-system\src\app\components\attendance\attendance-form\" />
+    <Folder Include="frontend\employee-management-system\src\app\components\auth\login\" />
+    <Folder Include="frontend\employee-management-system\src\app\components\departments\departments-list\" />
+    <Folder Include="frontend\employee-management-system\src\app\components\departments\departments-form\" />
+    <Folder Include="frontend\employee-management-system\src\app\components\employees\employee-detail\" />
+    <Folder Include="frontend\employee-management-system\src\app\components\employees\employee-form\" />
+    <Folder Include="frontend\employee-management-system\src\app\components\dashboard\" />
+    <Folder Include="frontend\employee-management-system\src\app\components\reports\" />
+    <Folder Include="frontend\employee-management-system\src\app\services\" />
+  </ItemGroup>
+
+</Project>
