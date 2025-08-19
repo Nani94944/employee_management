@@ -15,9 +15,7 @@
     <Folder Include="frontend\employee-management-system\src\app\components\attendance\attendance-form\" />
     <Folder Include="frontend\employee-management-system\src\app\components\auth\login\" />
     <Folder Include="frontend\employee-management-system\src\app\components\departments\departments-list\" />
-    <Folder Include="frontend\employee-management-system\src\app\components\departments\departments-form\" />
     <Folder Include="frontend\employee-management-system\src\app\components\employees\employee-detail\" />
-    <Folder Include="frontend\employee-management-system\src\app\components\employees\employee-form\" />
     <Folder Include="frontend\employee-management-system\src\app\components\dashboard\" />
     <Folder Include="frontend\employee-management-system\src\app\components\reports\" />
     <Folder Include="frontend\employee-management-system\src\app\services\" />
